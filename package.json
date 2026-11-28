@@ -1,6 +1,6 @@
 {
   "name": "@learnitlessons-lab/contoso-greeting-dry",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Contoso greeting helper (lab package)",
   "main": "index.js",
   "repository": {
